@@ -16,7 +16,7 @@ The workbook uses Excel charts and summary tables to turn transaction-level data
 
 ## 📸 Dashboard Preview
 
-![Excel Dashboard](images/dashboard.png)
+![Excel Dashboard](Retail Sales Performance Dashboard.png) Retail Sales Performance Dashboard.png
 
 ## 🎯 Project Objectives
 
