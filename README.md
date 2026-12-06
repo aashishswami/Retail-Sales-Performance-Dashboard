@@ -14,6 +14,10 @@ This project presents a retail business dataset through an Excel dashboard. It b
 
 The workbook uses Excel charts and summary tables to turn transaction-level data into a visual business report.
 
+## 📸 Dashboard Preview
+
+![Excel Dashboard](images/dashboard.png)
+
 ## 🎯 Project Objectives
 
 - Track monthly sales performance.
