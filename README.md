@@ -99,14 +99,6 @@ This dashboard can help explore questions such as:
 - Which beverage brands contribute more to operating profit?
 - Which of the displayed cities have stronger sales performance?
 
-## 📷 Dashboard Preview
-
-Add a screenshot of the `DASHBOARD` worksheet to your repository and update the image path below:
-
-```md
-![Retail Sales Dashboard](images/dashboard-preview.png)
-```
-
 ## 📚 What I Practiced
 
 - Organizing and understanding a business dataset
